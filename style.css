@@ -1,0 +1,246 @@
+body {
+
+margin:0;
+
+font-family:
+Arial, Helvetica, sans-serif;
+
+background:
+linear-gradient(
+#9dd8ff,
+#ffffff
+);
+
+font-size:12px;
+
+}
+
+
+.page {
+
+width:970px;
+
+margin:auto;
+
+}
+
+
+
+.top {
+
+height:55px;
+
+margin-top:20px;
+
+background:
+linear-gradient(
+#5bb5ff,
+#2374b9
+);
+
+border:1px solid #555;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 15px;
+
+}
+
+
+
+.logo {
+
+font-size:36px;
+
+font-weight:bold;
+
+color:white;
+
+text-shadow:
+2px 2px #555;
+
+font-style:italic;
+
+}
+
+
+
+.play {
+
+background:#56b52b;
+
+border:2px solid white;
+
+color:white;
+
+font-size:18px;
+
+font-weight:bold;
+
+padding:8px 25px;
+
+}
+
+
+
+.nav {
+
+background:#285b8f;
+
+color:white;
+
+padding:8px;
+
+border:1px solid #444;
+
+}
+
+
+
+.layout {
+
+display:grid;
+
+grid-template-columns:
+180px 1fr 180px;
+
+gap:8px;
+
+margin-top:8px;
+
+}
+
+
+
+.box {
+
+background:white;
+
+border:1px solid #888;
+
+padding:8px;
+
+margin-bottom:8px;
+
+}
+
+
+
+.box h3 {
+
+margin:-8px -8px 8px;
+
+padding:5px;
+
+background:#ddd;
+
+font-size:13px;
+
+}
+
+
+
+input {
+
+width:150px;
+
+margin-bottom:5px;
+
+}
+
+
+
+button {
+
+cursor:pointer;
+
+}
+
+
+
+.banner {
+
+height:150px;
+
+background:white;
+
+border:1px solid #888;
+
+}
+
+
+
+.bigplay,
+.playgame {
+
+background:#2da8ff;
+
+color:white;
+
+font-weight:bold;
+
+font-size:18px;
+
+border:2px solid #1269a8;
+
+padding:8px 20px;
+
+}
+
+
+
+.game {
+
+display:flex;
+
+gap:10px;
+
+}
+
+
+
+.thumbnail {
+
+width:240px;
+
+height:130px;
+
+background:
+linear-gradient(
+#86c55b,
+#3b7928
+);
+
+border:1px solid #555;
+
+}
+
+
+
+.cube {
+
+width:60px;
+
+height:60px;
+
+background:#8b5a2b;
+
+margin:40px auto;
+
+}
+
+
+
+footer {
+
+text-align:center;
+
+padding:20px;
+
+font-size:10px;
+
+}
